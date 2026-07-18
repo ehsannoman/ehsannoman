@@ -141,7 +141,7 @@ I enjoy learning new technologies, experimenting with different tools and framew
 - Kaggle
 
 ---
-
+<!--
 # 🚀 Projects & Research Interests
 
 ### Artificial Intelligence & Machine Learning
@@ -163,7 +163,7 @@ I enjoy learning new technologies, experimenting with different tools and framew
 - Hardware-software integration
 
 ---
-
+-->
 # 📚 Currently Exploring
 
 - Advanced Machine Learning Techniques
@@ -173,7 +173,7 @@ I enjoy learning new technologies, experimenting with different tools and framew
 - Open Source Development
 
 ---
-
+<!--
 # 🌱 Beyond Coding
 
 - Learning new technologies
@@ -184,7 +184,7 @@ I enjoy learning new technologies, experimenting with different tools and framew
 ---
 
 <div align="center">
-
+-->
 ### Thanks for visiting my profile!
 
 Always open to learning, collaboration, and new opportunities.
