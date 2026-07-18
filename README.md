@@ -6,141 +6,100 @@
 
 Exploring Artificial Intelligence, Machine Learning, Software Development, IoT, and Modern Computing Technologies through continuous learning and practical projects.
 
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="38"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://skillicons.dev/icons?i=gmail" width="38"/>
-  </a>
-</p>
-
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Computer Science and Engineering graduate with an interest in building practical software solutions and exploring emerging technologies.
+I am a Computer Science and Engineering graduate passionate about building practical software solutions and exploring emerging technologies.
 
-My areas of interest include Artificial Intelligence, Machine Learning, Computer Vision, Natural Language Processing, Internet of Things (IoT), and modern software development.
+My interests include **Artificial Intelligence, Machine Learning, Computer Vision, Natural Language Processing, Internet of Things (IoT), and Software Development**.
 
-I enjoy learning new technologies, experimenting with different tools and frameworks, and developing projects that solve real-world problems.
+I enjoy learning new technologies, experimenting with modern tools, and developing projects that solve real-world problems.
 
 ---
 
 # 💻 Technical Skills
 
-## Programming Languages
+### Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,dart,php" />
 </p>
 
-**Also Familiar With**
-- MATLAB
+**Also Familiar With:** MATLAB
 
 ---
 
-## Web Development
+### Web Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,php,dotnet,vite" />
 </p>
 
-**Concepts & Technologies**
-- Frontend Development
-- Backend Development
-- Web Application Development
+**Concepts:** Frontend Development • Backend Development • Web Applications
 
 ---
 
-## Mobile Application Development
+### Mobile Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=flutter,firebase" />
 </p>
 
-**Experience With**
-- Flutter Application Development
-- Firebase Integration
-- Mobile UI Development
+**Experience:** Flutter • Firebase • Mobile UI Development
 
 ---
 
-## Artificial Intelligence & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
 </p>
 
-**Libraries & Tools**
+**Libraries:** NumPy • Pandas • Scikit-learn • Matplotlib • Jupyter Notebook
 
-- NumPy
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Jupyter Notebook
-
-**Areas of Interest**
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Natural Language Processing
-- Large Language Models
+**Domains:** Machine Learning • Deep Learning • Computer Vision • Natural Language Processing • Large Language Models
 
 ---
 
-## IoT & Embedded Systems
+### IoT & Embedded Systems
 
 <p>
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 </p>
 
-**Technologies**
-
-- Arduino
-- ESP32
-- Raspberry Pi
-- Microcontrollers
-- Microprocessors
-- Embedded Systems
+**Technologies:** ESP32 • Arduino • Raspberry Pi • Microcontrollers • Microprocessors • Embedded Systems
 
 ---
 
-## Databases
+### Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,firebase" />
 </p>
 
-**Additional Database Experience**
-
-- Apache Derby
+**Additional Experience:** Apache Derby
 
 ---
 
-## Desktop Application Development
+### Desktop Development
 
-- Java Swing
-- Apache Derby
+**Technologies:** Java Swing • Apache Derby
 
 ---
 
-## Developer Tools
+### Developer Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
 </p>
 
-**Platforms**
-
-- Google Colab
-- Kaggle
+**Platforms:** Google Colab • Kaggle
 
 ---
+
 <!--
 # 🚀 Projects & Research Interests
 
@@ -161,30 +120,22 @@ I enjoy learning new technologies, experimenting with different tools and framew
 - Sensor-based Systems
 - Microcontroller Projects
 - Hardware-software integration
-
----
 -->
-# 📚 Currently Exploring
 
-- Advanced Machine Learning Techniques
-- Large Language Models (LLMs)
-- Vision-Language Models
-- Modern Software Engineering Practices
-- Open Source Development
+## 📚 Currently Exploring
+
+**Topics:** Advanced Machine Learning • Large Language Models (LLMs) • Vision-Language Models • Modern Software Engineering • Open Source Development
 
 ---
+
 <!--
-# 🌱 Beyond Coding
+## 🌱 Beyond Coding
 
-- Learning new technologies
-- Improving software development skills
-- Exploring research-oriented projects
-- Collaborating on interesting ideas
-
----
+Learning new technologies • Improving software development skills • Exploring research-oriented projects • Collaborating on interesting ideas
 
 <div align="center">
 -->
+
 ### Thanks for visiting my profile!
 
 Always open to learning, collaboration, and new opportunities.
